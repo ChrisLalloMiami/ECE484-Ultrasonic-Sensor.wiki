@@ -5,4 +5,7 @@
 <p>The HC-SR04 is a common, affordable ultrasonic sensor, useful for low-range distance measurement and object detection. This device (and other ultrasonic sensors like it) waits for a trigger before sending an ultrasonic pulse through its transmitter. If the transmitted wave bounces back into the receiver, the device outputs a signal, denoting a received echo. Due to the simplicity of its operation and its cost-effectiveness (<$4.00), the HC-SR04 is commonly used in DIY embedded systems.</p>
 
 <h2>Overview</h2>
-This repository houses a solution for interfacing with the HC-SR04 on an Arduino Uno R3, using an AVR toolchain to compile low-level embedded C and upload it to the Arduino. The example functionality of **main.c**
+<p>This repository houses a solution for interfacing with the HC-SR04 on an Arduino Uno R3, using an AVR toolchain to compile low-level embedded C and upload it to the Arduino. The example functionality given here intends for the user to connect a serial terminal (PuTTY, Tera Term, etc.) after uploading to the Arduino, at which point distance measurements in centimeters will be outputted every 0.2 seconds.</p>
+
+<h2>Embedded Analysis</h2>
+To interface with the ultrasonic sensor, the embedded C must correctly configure and interface with the appropriate built-in timers and pin interrupts on the Arduino. The Arduino Uno features pin interrupts on pins 2 and 3 (INT0 and INT1). Thus, the HC-SR04's ECHO output is restricted to one of these pins. Depending on which pins are selected in the configuration file (<b>ultrasonic.h</b>), different registers on the Arduino will be configured.
