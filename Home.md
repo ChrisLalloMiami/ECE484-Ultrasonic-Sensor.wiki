@@ -41,3 +41,6 @@ ISR(INTERRUPT_VECT) {
 ```
 
 Using the ISR with the configurations above, each time a logical change is detected on the ECHO pin, the timer's counter is reset.
+
+<h2>Video Demonstration</h2>
+A video demonstration of the project can be found <a href="www.google.com">here</a>.
