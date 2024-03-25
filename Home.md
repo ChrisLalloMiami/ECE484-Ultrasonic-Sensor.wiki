@@ -24,6 +24,7 @@ EICRA |= (1 << ISC10); // Any logical change on INT1 generates an interrupt requ
 In addition, a hardware timer must be configured with the desired prescaler to time the response of each echo. In this design, a prescaler of 64 is used. That is, the 16MHz clock is divided by 64, resulting in a 250kHz clock.
 
 ```cpp
+// Configure Timer1
 TCCR1B = (0 << CS12) | (1 << CS11) | (1 << CS10); 
 ```
 
