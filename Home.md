@@ -26,3 +26,17 @@ In addition, a hardware timer must be configured with the desired prescaler to t
 ```cpp
 TCCR1B = (0 << CS12) | (1 << CS11) | (1 << CS10); 
 ```
+
+After configuring all timers and interrupt pins, an interrupt is attached to the appropriate interrupt pin through the interrupt service routine (ISR).
+
+```cpp
+ISR(INTERRUPT_VECT) {
+    if (PIN_PORT & (1 << ECHO_PIN)) {
+        TCNT1 = 0;
+    } else {
+        counter = TCNT1;
+    }
+}
+```
+
+Using the ISR with the configurations above, each time a logical change is detected on the ECHO pin, the timer's counter is reset.
