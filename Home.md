@@ -14,7 +14,7 @@ Basic wiring for this circuit is shown in the diagram below. This schematic assu
 
 
 <h2>Embedded Analysis</h2>
-To interface with the ultrasonic sensor, the embedded C must correctly configure and interface with the appropriate built-in timers and pin interrupts on the Arduino. The Arduino Uno features pin interrupts on pins 2 and 3 (INT0 and INT1). Thus, the HC-SR04's ECHO output is restricted to one of these pins. Depending on which pins are selected in the configuration file (<b>ultrasonic.h</b>), different registers on the Arduino will be configured. Both configurations are shown and explained below.
+To interface with the ultrasonic sensor, the embedded C must correctly configure and interface with the appropriate built-in timers and pin interrupts on the Arduino. The Arduino Uno features pin interrupts on pins 2 and 3 (INT0 and INT1). Thus, the HC-SR04's ECHO output is restricted to one of these pins (to avoid a polling solution). Depending on which pins are selected in the configuration file (<b>ultrasonic.h</b>), different registers on the Arduino will be configured. Both configurations are shown and explained below.
 
 
 ```cpp
