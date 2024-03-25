@@ -8,7 +8,7 @@
 <p>This repository houses a solution for interfacing with the HC-SR04 on an Arduino Uno R3, using an AVR toolchain to compile low-level embedded C and upload it to the Arduino. The example functionality given here intends for the user to connect a serial terminal (PuTTY, Tera Term, etc.) after uploading to the Arduino, at which point distance measurements in centimeters will be outputted every 0.2 seconds.</p>
 
 <h2>Circuit Setup</h2>
-Basic wiring for this circuit is shown in the diagram below. This schematic assumes that TRIG has been assigned to pin 2 and ECHO to pin 3. Ensure VCC goes to 5V and GND goes to an appropriate ground pin.
+Basic wiring for this circuit is shown in the diagram below. This schematic assumes that TRIG has been assigned to pin 2 and ECHO to pin 3. Ensure VCC goes to 5V and GND goes to an appropriate ground pin. <b>Note:</b> for pin configurations, see <b>ultrasonic.h</b>. See the README for more details.
 
 ![image](https://github.com/ChrisLalloMiami/ECE484-Ultrasonic-Sensor/assets/118037135/b6dc38ed-7e3e-481c-8fee-e6439e2a72ea)
 
